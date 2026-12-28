@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+<title id="title">The accuracy-recall gap</title><desc id="desc">Held-out test accuracy versus a majority baseline and positive recall overall and by housing group.</desc>
+<rect width="960" height="440" fill="#ffffff" rx="12" stroke="#d8e2eb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="44" font-size="27" fill="#172b4d" font-weight="700" text-anchor="start">The accuracy–recall gap</text>
+<text x="34" y="70" font-size="15" fill="#4d627b" font-weight="400" text-anchor="start">Reserved test set · 4,476 records · threshold 0.5</text>
+<text x="34" y="116" font-size="19" fill="#172b4d" font-weight="700" text-anchor="start">Overall performance</text>
+<text x="507" y="116" font-size="19" fill="#172b4d" font-weight="700" text-anchor="start">Recall by housing-loan group</text>
+<line x1="477.000" y1="103.000" x2="477.000" y2="347.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="34" y="152" font-size="15" fill="#172b4d" font-weight="700" text-anchor="start">Final model accuracy</text>
+<text x="444" y="152" font-size="15" fill="#2855a6" font-weight="700" text-anchor="end">89.30%</text>
+<rect x="34" y="162" width="410.000" height="15" rx="4" fill="#e9eff4"/>
+<rect x="34" y="162" width="366.124" height="15" rx="4" fill="#2855a6"/>
+<text x="34" y="212" font-size="15" fill="#172b4d" font-weight="700" text-anchor="start">Majority baseline accuracy</text>
+<text x="444" y="212" font-size="15" fill="#4d627b" font-weight="700" text-anchor="end">88.27%</text>
+<rect x="34" y="222" width="410.000" height="15" rx="4" fill="#e9eff4"/>
+<rect x="34" y="222" width="361.910" height="15" rx="4" fill="#4d627b"/>
+<text x="34" y="272" font-size="15" fill="#172b4d" font-weight="700" text-anchor="start">Positive-class recall</text>
+<text x="444" y="272" font-size="15" fill="#087f8c" font-weight="700" text-anchor="end">18.48%</text>
+<rect x="34" y="282" width="410.000" height="15" rx="4" fill="#e9eff4"/>
+<rect x="34" y="282" width="75.752" height="15" rx="4" fill="#087f8c"/>
+<text x="34" y="316" font-size="13" fill="#4d627b" font-weight="400" text-anchor="start">97 of 525 positive cases detected</text>
+<text x="507" y="152" font-size="15" fill="#172b4d" font-weight="700" text-anchor="start">Housing code 0</text>
+<text x="917" y="152" font-size="15" fill="#087f8c" font-weight="700" text-anchor="end">25.68%</text>
+<rect x="507" y="162" width="410.000" height="15" rx="4" fill="#e9eff4"/>
+<rect x="507" y="162" width="105.287" height="15" rx="4" fill="#087f8c"/>
+<text x="507" y="196" font-size="13" fill="#4d627b" font-weight="400" text-anchor="start">85 of 331 positive cases detected</text>
+<text x="507" y="225" font-size="15" fill="#172b4d" font-weight="700" text-anchor="start">Housing code 1</text>
+<text x="917" y="225" font-size="15" fill="#b76624" font-weight="700" text-anchor="end">6.19%</text>
+<rect x="507" y="235" width="410.000" height="15" rx="4" fill="#e9eff4"/>
+<rect x="507" y="235" width="25.361" height="15" rx="4" fill="#b76624"/>
+<text x="507" y="269" font-size="13" fill="#4d627b" font-weight="400" text-anchor="start">12 of 194 positive cases detected</text>
+<text x="507" y="314" font-size="17" fill="#b76624" font-weight="700" text-anchor="start">19.49 pp recall gap</text>
+<line x1="34.000" y1="338.000" x2="444.000" y2="338.000" stroke="#d8e2eb" stroke-width="1"/>
+<line x1="34.000" y1="338.000" x2="34.000" y2="343.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="34.0" y="359" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">0%</text>
+<line x1="136.500" y1="338.000" x2="136.500" y2="343.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="136.5" y="359" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">25%</text>
+<line x1="239.000" y1="338.000" x2="239.000" y2="343.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="238.99999999999997" y="359" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">50%</text>
+<line x1="341.500" y1="338.000" x2="341.500" y2="343.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="341.5" y="359" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">75%</text>
+<line x1="444.000" y1="338.000" x2="444.000" y2="343.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="443.99999999999994" y="359" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">100%</text>
+<line x1="507.000" y1="338.000" x2="917.000" y2="338.000" stroke="#d8e2eb" stroke-width="1"/>
+<line x1="507.000" y1="338.000" x2="507.000" y2="343.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="507.0" y="359" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">0%</text>
+<line x1="609.500" y1="338.000" x2="609.500" y2="343.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="609.5" y="359" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">25%</text>
+<line x1="712.000" y1="338.000" x2="712.000" y2="343.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="712.0" y="359" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">50%</text>
+<line x1="814.500" y1="338.000" x2="814.500" y2="343.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="814.5" y="359" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">75%</text>
+<line x1="917.000" y1="338.000" x2="917.000" y2="343.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="917.0" y="359" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">100%</text>
+<rect x="34" y="382" width="883.000" height="34" rx="5" fill="#edf5f6"/>
+<text x="48" y="404" font-size="15" fill="#172b4d" font-weight="700" text-anchor="start">The model missed 428 positive cases and improved accuracy by only 1.03 percentage points.</text>
+</g></svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="492" viewBox="0 0 960 492" role="img" aria-labelledby="title desc">
+<title id="title">Comparison of eight neural network architectures</title><desc id="desc">Final validation binary cross-entropy and positive recall. Model 3 is selected.</desc>
+<rect width="960" height="492" fill="#ffffff" rx="12" stroke="#d8e2eb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="44" font-size="27" fill="#172b4d" font-weight="700" text-anchor="start">Architecture exploration</text>
+<text x="34" y="69" font-size="15" fill="#4d627b" font-weight="400" text-anchor="start">Same validation data · 80 epochs · Adam · batch size 32 · threshold 0.5</text>
+<text x="34" y="110" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">Hidden ReLU units</text>
+<text x="250" y="110" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">Validation BCE ↓</text>
+<text x="650" y="110" font-size="16" fill="#172b4d" font-weight="700" text-anchor="start">Positive recall ↑</text>
+<line x1="250.000" y1="142.000" x2="250.000" y2="424.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="250.0" y="135" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">0.320</text>
+<line x1="301.400" y1="142.000" x2="301.400" y2="424.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="301.40000000000003" y="135" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">0.325</text>
+<line x1="352.800" y1="142.000" x2="352.800" y2="424.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="352.80000000000007" y="135" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">0.330</text>
+<line x1="404.200" y1="142.000" x2="404.200" y2="424.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="404.20000000000016" y="135" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">0.335</text>
+<line x1="455.600" y1="142.000" x2="455.600" y2="424.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="455.6000000000002" y="135" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">0.340</text>
+<line x1="507.000" y1="142.000" x2="507.000" y2="424.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="506.99999999999966" y="135" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">0.345</text>
+<line x1="650.000" y1="142.000" x2="650.000" y2="424.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="650.0" y="135" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">0%</text>
+<line x1="712.500" y1="142.000" x2="712.500" y2="424.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="712.5" y="135" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">5%</text>
+<line x1="775.000" y1="142.000" x2="775.000" y2="424.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="775.0" y="135" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">10%</text>
+<line x1="837.500" y1="142.000" x2="837.500" y2="424.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="837.5" y="135" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">15%</text>
+<line x1="900.000" y1="142.000" x2="900.000" y2="424.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="900.0" y="135" font-size="11" fill="#4d627b" font-weight="400" text-anchor="middle">20%</text>
+<text x="34" y="164" font-size="15" fill="#172b4d" font-weight="400" text-anchor="start">M1  ·  3</text>
+<circle cx="452.516" cy="159.000" r="4.5" fill="#2855a6"/>
+<text x="575" y="164" font-size="14" fill="#2855a6" font-weight="400" text-anchor="end">0.3397</text>
+<rect x="650" y="154" width="33.375" height="10" rx="4" fill="#2855a6"/>
+<text x="931" y="164" font-size="14" fill="#2855a6" font-weight="400" text-anchor="end">2.67%</text>
+<text x="34" y="199" font-size="15" fill="#172b4d" font-weight="400" text-anchor="start">M2  ·  8</text>
+<circle cx="452.516" cy="194.000" r="4.5" fill="#2855a6"/>
+<text x="575" y="199" font-size="14" fill="#2855a6" font-weight="400" text-anchor="end">0.3397</text>
+<rect x="650" y="189" width="47.750" height="10" rx="4" fill="#2855a6"/>
+<text x="931" y="199" font-size="14" fill="#2855a6" font-weight="400" text-anchor="end">3.82%</text>
+<rect x="24" y="213" width="913.000" height="28" rx="4" fill="#edf5f6"/>
+<text x="34" y="234" font-size="15" fill="#172b4d" font-weight="700" text-anchor="start">M3  ·  16</text>
+<text x="172" y="234" font-size="12" fill="#087f8c" font-weight="700" text-anchor="start">Selected</text>
+<circle cx="297.288" cy="229.000" r="6" fill="#087f8c"/>
+<text x="575" y="234" font-size="14" fill="#087f8c" font-weight="700" text-anchor="end">0.3246</text>
+<rect x="650" y="224" width="164.625" height="10" rx="4" fill="#087f8c"/>
+<text x="931" y="234" font-size="14" fill="#087f8c" font-weight="700" text-anchor="end">13.17%</text>
+<text x="34" y="269" font-size="15" fill="#172b4d" font-weight="400" text-anchor="start">M4  ·  32</text>
+<circle cx="341.492" cy="264.000" r="4.5" fill="#2855a6"/>
+<text x="575" y="269" font-size="14" fill="#2855a6" font-weight="400" text-anchor="end">0.3289</text>
+<rect x="650" y="259" width="169.375" height="10" rx="4" fill="#2855a6"/>
+<text x="931" y="269" font-size="14" fill="#2855a6" font-weight="400" text-anchor="end">13.55%</text>
+<text x="34" y="304" font-size="15" fill="#172b4d" font-weight="400" text-anchor="start">M5  ·  64</text>
+<circle cx="318.876" cy="299.000" r="4.5" fill="#2855a6"/>
+<text x="575" y="304" font-size="14" fill="#2855a6" font-weight="400" text-anchor="end">0.3267</text>
+<rect x="650" y="294" width="171.750" height="10" rx="4" fill="#2855a6"/>
+<text x="931" y="304" font-size="14" fill="#2855a6" font-weight="400" text-anchor="end">13.74%</text>
+<text x="34" y="339" font-size="15" fill="#172b4d" font-weight="400" text-anchor="start">M6  ·  16 → 8</text>
+<circle cx="309.624" cy="334.000" r="4.5" fill="#2855a6"/>
+<text x="575" y="339" font-size="14" fill="#2855a6" font-weight="400" text-anchor="end">0.3258</text>
+<rect x="650" y="329" width="178.875" height="10" rx="4" fill="#2855a6"/>
+<text x="931" y="339" font-size="14" fill="#2855a6" font-weight="400" text-anchor="end">14.31%</text>
+<text x="34" y="374" font-size="15" fill="#172b4d" font-weight="400" text-anchor="start">M7  ·  32 → 16</text>
+<circle cx="388.780" cy="369.000" r="4.5" fill="#2855a6"/>
+<text x="575" y="374" font-size="14" fill="#2855a6" font-weight="400" text-anchor="end">0.3335</text>
+<rect x="650" y="364" width="198.000" height="10" rx="4" fill="#2855a6"/>
+<text x="931" y="374" font-size="14" fill="#2855a6" font-weight="400" text-anchor="end">15.84%</text>
+<text x="34" y="409" font-size="15" fill="#172b4d" font-weight="400" text-anchor="start">M8  ·  32 → 16 → 8</text>
+<circle cx="370.276" cy="404.000" r="4.5" fill="#2855a6"/>
+<text x="575" y="409" font-size="14" fill="#2855a6" font-weight="400" text-anchor="end">0.3317</text>
+<rect x="650" y="399" width="193.250" height="10" rx="4" fill="#2855a6"/>
+<text x="931" y="409" font-size="14" fill="#2855a6" font-weight="400" text-anchor="end">15.46%</text>
+<text x="34" y="459" font-size="14" fill="#4d627b" font-weight="400" text-anchor="start">Model 3 had the lowest observed validation BCE. Model 7 had the highest positive recall.</text>
+</g></svg>

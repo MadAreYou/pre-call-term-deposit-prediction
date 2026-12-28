@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
+<title id="title">Learning curves for the final model</title><desc id="desc">Training and validation binary cross-entropy for the recorded 80-epoch SGD final run.</desc>
+<rect width="960" height="430" fill="#ffffff" rx="12" stroke="#d8e2eb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="44" font-size="27" fill="#172b4d" font-weight="700" text-anchor="start">Final model learning curves</text>
+<text x="34" y="70" font-size="15" fill="#4d627b" font-weight="400" text-anchor="start">SGD · batch size 8 · 80 epochs · binary cross-entropy</text>
+<line x1="675.000" y1="44.000" x2="701.000" y2="44.000" stroke="#2855a6" stroke-width="3"/>
+<text x="709" y="49" font-size="13" fill="#172b4d" font-weight="400" text-anchor="start">Training</text>
+<line x1="804.000" y1="44.000" x2="830.000" y2="44.000" stroke="#b76624" stroke-width="3"/>
+<text x="838" y="49" font-size="13" fill="#172b4d" font-weight="400" text-anchor="start">Validation</text>
+<line x1="82.000" y1="350.000" x2="909.000" y2="350.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="70" y="354.0" font-size="12" fill="#4d627b" font-weight="400" text-anchor="end">0.31</text>
+<line x1="82.000" y1="301.000" x2="909.000" y2="301.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="70" y="304.99999999999994" font-size="12" fill="#4d627b" font-weight="400" text-anchor="end">0.32</text>
+<line x1="82.000" y1="252.000" x2="909.000" y2="252.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="70" y="255.9999999999999" font-size="12" fill="#4d627b" font-weight="400" text-anchor="end">0.33</text>
+<line x1="82.000" y1="203.000" x2="909.000" y2="203.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="70" y="206.99999999999983" font-size="12" fill="#4d627b" font-weight="400" text-anchor="end">0.34</text>
+<line x1="82.000" y1="154.000" x2="909.000" y2="154.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="70" y="158.00000000000006" font-size="12" fill="#4d627b" font-weight="400" text-anchor="end">0.35</text>
+<line x1="82.000" y1="105.000" x2="909.000" y2="105.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="70" y="109.0" font-size="12" fill="#4d627b" font-weight="400" text-anchor="end">0.36</text>
+<line x1="82.000" y1="105.000" x2="82.000" y2="350.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="82.0" y="374" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">1</text>
+<line x1="176.215" y1="105.000" x2="176.215" y2="350.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="176.21518987341773" y="374" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">10</text>
+<line x1="280.899" y1="105.000" x2="280.899" y2="350.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="280.8987341772152" y="374" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">20</text>
+<line x1="385.582" y1="105.000" x2="385.582" y2="350.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="385.5822784810127" y="374" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">30</text>
+<line x1="490.266" y1="105.000" x2="490.266" y2="350.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="490.26582278481015" y="374" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">40</text>
+<line x1="594.949" y1="105.000" x2="594.949" y2="350.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="594.9493670886076" y="374" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">50</text>
+<line x1="699.633" y1="105.000" x2="699.633" y2="350.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="699.632911392405" y="374" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">60</text>
+<line x1="804.316" y1="105.000" x2="804.316" y2="350.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="804.3164556962025" y="374" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">70</text>
+<line x1="909.000" y1="105.000" x2="909.000" y2="350.000" stroke="#d8e2eb" stroke-width="1"/>
+<text x="909.0" y="374" font-size="12" fill="#4d627b" font-weight="400" text-anchor="middle">80</text>
+<polyline points="82.00,117.17 92.47,225.16 102.94,254.21 113.41,269.18 123.87,273.36 134.34,279.42 144.81,283.47 155.28,288.56 165.75,288.21 176.22,293.20 186.68,289.42 197.15,294.50 207.62,294.58 218.09,296.14 228.56,295.69 239.03,299.20 249.49,300.17 259.96,301.85 270.43,299.63 280.90,301.09 291.37,303.22 301.84,303.62 312.30,306.25 322.77,303.51 333.24,305.58 343.71,304.55 354.18,305.24 364.65,308.50 375.11,308.60 385.58,309.46 396.05,308.79 406.52,309.53 416.99,309.39 427.46,310.60 437.92,310.77 448.39,310.46 458.86,309.33 469.33,314.32 479.80,312.71 490.27,312.00 500.73,315.04 511.20,312.24 521.67,311.92 532.14,314.86 542.61,310.88 553.08,312.83 563.54,312.84 574.01,316.48 584.48,313.82 594.95,317.05 605.42,316.18 615.89,318.76 626.35,318.24 636.82,317.91 647.29,316.46 657.76,316.58 668.23,315.57 678.70,318.58 689.16,321.06 699.63,320.92 710.10,318.54 720.57,319.26 731.04,319.10 741.51,322.14 751.97,322.18 762.44,319.71 772.91,321.98 783.38,322.16 793.85,322.84 804.32,323.55 814.78,323.29 825.25,323.27 835.72,323.99 846.19,322.47 856.66,322.23 867.13,322.57 877.59,323.83 888.06,324.20 898.53,326.20 909.00,323.93" fill="none" stroke="#2855a6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="82.00,198.46 92.47,216.78 102.94,241.63 113.41,243.54 123.87,253.64 134.34,240.92 144.81,239.90 155.28,223.08 165.75,247.45 176.22,223.32 186.68,257.11 197.15,254.12 207.62,236.68 218.09,262.12 228.56,256.43 239.03,222.19 249.49,241.80 259.96,253.61 270.43,262.53 280.90,253.65 291.37,252.73 301.84,262.07 312.30,262.05 322.77,255.57 333.24,244.34 343.71,267.21 354.18,265.44 364.65,267.76 375.11,237.79 385.58,269.69 396.05,254.44 406.52,263.68 416.99,253.36 427.46,260.15 437.92,258.05 448.39,258.25 458.86,251.17 469.33,254.00 479.80,253.75 490.27,266.28 500.73,267.96 511.20,243.91 521.67,259.25 532.14,264.14 542.61,265.26 553.08,266.11 563.54,268.31 574.01,261.44 584.48,257.54 594.95,260.79 605.42,267.27 615.89,259.48 626.35,261.35 636.82,257.51 647.29,263.94 657.76,256.75 668.23,270.66 678.70,268.22 689.16,269.55 699.63,270.96 710.10,269.18 720.57,271.16 731.04,262.35 741.51,245.36 751.97,268.61 762.44,255.27 772.91,251.35 783.38,245.04 793.85,268.31 804.32,254.99 814.78,265.23 825.25,269.91 835.72,232.16 846.19,257.72 856.66,273.06 867.13,262.52 877.59,270.20 888.06,267.14 898.53,267.18 909.00,244.94" fill="none" stroke="#b76624" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="495.5" y="403" font-size="14" fill="#4d627b" font-weight="400" text-anchor="middle">Epoch</text>
+<text x="34" y="93" font-size="12" fill="#4d627b" font-weight="400" text-anchor="start">BCE</text>
+</g></svg>
